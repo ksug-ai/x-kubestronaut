@@ -17,15 +17,17 @@ Add a new entry to the JSON array in `users.json`. The example below uses fictio
 
 ```json
 {
-  "name": "Example Member",
-  "github": "example-member",
-  "certs": ["x-kubestronaut"],
+  "name": "Yongkang He",
+  "github": "yongkanghe",
+  "certs": ["x-kubestronaut", "kubestrong", "awstronaut"],
   "city": "Melbourne",
   "country": "Australia",
-  "date": "2025-01-15",
-  "bio": "Former Kubestronaut and Kubernetes community contributor",
-  "linkedin": "example-member",
-  "avatar": "/avatars/example-member.png"
+  "date": "2026-12-18",
+  "bio": "Founder @KSUG.AI | Creator @kubestrong & @awstronaut | x-kubestronaut | AWS Builder | Azure MVP | Google GDE | Alibaba MVP | Multi-Cloud | Community Reach | DevRel | 300K Social Reach",
+  "twitter": "yongkanghe",
+  "linkedin": "yongkanghe",
+  "website": "https://ksug.ai",
+  "avatar": "/avatars/yongkanghe.png"
 }
 ```
 
