@@ -13,7 +13,7 @@ Your experience, knowledge and contributions to the Kubernetes community continu
 
 ### JSON format
 
-Add a new entry to the JSON array in `users.json`. The example below uses fictional details.
+Add a new entry to the end of the JSON array in `users.json`. Here's an example. 
 
 ```json
 {
@@ -61,16 +61,10 @@ Add a new entry to the JSON array in `users.json`. The example below uses fictio
 
 For help, see the [GitHub pull request guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests).
 
-## Map data and deployment
-
-This repository follows the [Kubestrong](https://github.com/ksug-ai/kubestrong) data structure. The map frontend can consume `users.json` and the `avatars/` directory.
-
-Pull requests automatically validate profile JSON and avatar files. The deployment workflow publishes the data to `gs://ksug-ai-bucket1/x-kubestronaut/` when the repository has the `GCP_SA_KEY` secret configured and the `GCP_DEPLOY_ENABLED` repository variable set to `true`. The map frontend must be configured to consume this new data source.
-
 ## Stay connected
 
 - [KSUG.AI](https://ksug.ai/?ref=github)
-- [KSUG.AI Linktree](https://linktr.ee/ksug.ai)
+- [awstronaut](https://awstronaut.com/?ref=github)
 - [Kubestrong](https://kubestrong.com/?ref=github)
 
 <sub>KSUG.AI is an independent community and is not affiliated with or endorsed by CNCF. Kubernetes and K8s are registered trademarks of The Linux Foundation.</sub>
