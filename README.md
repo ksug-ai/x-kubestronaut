@@ -1,6 +1,6 @@
 # 🌍 X-Kubestronaut Community Map
 
-Welcome to **x-kubestronaut**, a community initiative by [KSUG.AI](https://ksug.ai/?ref=github) celebrating people around the world who previously earned the Kubestronaut title and whose Kubestronaut status has since lapsed.
+Welcome to **x-kubestronaut**, a community initiative by [KSUG.AI](https://ksug.ai/?ref=github) celebrating people around the world who previously earned the [Kubestronaut](https://kb.ksug.ai) title and whose Kubestronaut status has since lapsed.
 
 Your experience, knowledge and contributions to the Kubernetes community continue beyond the lifetime of a certification. Join the map to recognize your achievement and connect with fellow former Kubestronauts.
 
@@ -63,8 +63,6 @@ For help, see the [GitHub pull request guide](https://docs.github.com/en/pull-re
 
 ## Stay connected
 
-- [KSUG.AI](https://ksug.ai/?ref=github)
-- [awstronaut](https://awstronaut.com/?ref=github)
-- [Kubestrong](https://kubestrong.com/?ref=github)
+- [awstronaut](https://awstronaut.com/?ref=github) & [Kubestrong](https://kubestrong.com/?ref=github) both created by [KSUG.AI](https://ksug.ai/?ref=github) - KubeSmart & AI User Group
 
 <sub>KSUG.AI is an independent community and is not affiliated with or endorsed by CNCF. Kubernetes and K8s are registered trademarks of The Linux Foundation.</sub>
