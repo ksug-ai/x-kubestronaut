@@ -11,5 +11,16 @@
     "linkedin": "yongkanghe",
     "website": "https://ksug.ai",
     "avatar": "/avatars/yongkanghe.png"
+  },
+  {
+    "name": "Lennox Thompson",
+    "github": "lethompson",
+     "certs": ["x-kubestronaut"],
+    "city": "Frederick",
+    "country": "United States",
+    "date": "2024-12-31",
+    "bio": "Expert Cloud Devops Engineer | x-kubestronaut | AWS Builder | Terraform | Docker | Saltstack | Google Cloud Builder | Multi-Cloud | Linux",
+    "linkedin": "lennox-thompson-7955a3a4",
+    "website": "https://lethompson.github.io"
   }
 ]
