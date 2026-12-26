@@ -23,5 +23,16 @@
     "linkedin": "lennox-thompson-7955a3a4",
     "website": "https://lethompson.github.io",
     "avatar": "/avatars/LennoxThompson.png"
+  },
+  {
+    "name": "Dong Ma",
+    "github": "larainema",
+    "certs": ["x-kubestronaut"],
+    "city": "Beijing",
+    "country": "China",
+    "date": "2025-01-02",
+    "bio": "DevOps engineer at VEXXHOST | OpenStack contributor since the Liberty release | KubeCon + CloudNativeCon China 2024 speaker",
+    "twitter": "wintermadong",
+    "linkedin": "dongma"
   }
 ]
