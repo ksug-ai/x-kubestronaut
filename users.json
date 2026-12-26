@@ -2,7 +2,7 @@
   {
     "name": "Yongkang He",
     "github": "yongkanghe",
-  "certs": ["x-kubestronaut", "kubestrong", "awstronaut"],
+    "certs": ["x-kubestronaut", "kubestrong", "awstronaut"],
     "city": "Melbourne",
     "country": "Australia",
     "date": "2026-12-18",
@@ -15,12 +15,13 @@
   {
     "name": "Lennox Thompson",
     "github": "lethompson",
-     "certs": ["x-kubestronaut"],
+    "certs": ["x-kubestronaut"],
     "city": "Frederick",
     "country": "United States",
     "date": "2024-12-31",
     "bio": "Expert Cloud Devops Engineer | x-kubestronaut | AWS Builder | Terraform | Docker | Saltstack | Google Cloud Builder | Multi-Cloud | Linux",
     "linkedin": "lennox-thompson-7955a3a4",
-    "website": "https://lethompson.github.io"
+    "website": "https://lethompson.github.io",
+    "avatar": "/avatars/LennoxThompson.png"
   }
 ]
