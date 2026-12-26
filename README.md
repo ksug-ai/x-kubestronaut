@@ -23,7 +23,7 @@ Add a new entry to the end of the JSON array in `users.json`. Here's an example.
   "city": "Melbourne",
   "country": "Australia",
   "date": "2026-12-18",
-  "bio": "Founder @KSUG.AI | Creator @kubestrong & @awstronaut | x-kubestronaut | AWS Builder | Azure MVP | Google GDE | Alibaba MVP | Multi-Cloud | Community Reach | DevRel | 300K Social Reach",
+  "bio": "Founder @KSUG.AI | Creator @kubestrong, @awstronaut, x-kubestronaut | AWS Builder | Google GDE| Multi-Cloud | Community Reach | DevRel | 300K Social Reach",
   "twitter": "yongkanghe",
   "linkedin": "yongkanghe",
   "website": "https://ksug.ai",
