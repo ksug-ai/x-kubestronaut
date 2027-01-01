@@ -23,5 +23,14 @@
     "linkedin": "lennox-thompson-7955a3a4",
     "website": "https://lethompson.github.io",
     "avatar": "/avatars/LennoxThompson.png"
-  }
+  },
+  {
+  "name": "Gary Tong",
+  "github": "vgary",
+  "certs": ["x-kubestronaut"],
+  "city": "Melbourne",
+  "country": "Australia",
+  "date": "2024-05-21",
+  "avatar": "/avatars/garytong.png"
+}
 ]
