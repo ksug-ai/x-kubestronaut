@@ -23,5 +23,20 @@
     "linkedin": "lennox-thompson-7955a3a4",
     "website": "https://lethompson.github.io",
     "avatar": "/avatars/LennoxThompson.png"
-  }
+  },
+  {
+    "name": "Jorge Andrade",
+    "github": "xandradx",
+    "certs": [
+        "x-kubestronaut"
+    ],
+    "city": "Guatemala City",
+    "country": "Guatemala",
+    "date": "2024-06-26",
+    "bio": "Co-Founder of ITM, passionate about open-source technologies and cloud-native solutions. As a user, speaker, instructor, contributor, and sponsor, I specialize in Kubernetes, Ansible, and Linux. I actively contribute to the community through training, workshops, and meetups, sharing knowledge, practical experiences, and best practices to help others grow.",
+    "twitter": "jlandrade",
+    "linkedin": "jorgeluisandradeescobar",
+    "website": "https://www.i-t-m.com",
+    "avatar": "/avatars/jorge-andrade.jpg"
+}
 ]
